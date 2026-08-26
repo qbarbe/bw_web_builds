@@ -23,8 +23,8 @@ RUN node --version && npm --version
 # Can be a tag, release, but prefer a commit hash because it's not changeable
 # https://github.com/bitwarden/clients/commit/${VAULT_VERSION}
 #
-# Using https://github.com/vaultwarden/vw_web_builds/tree/v2026.7.0
-ARG VAULT_VERSION=d2a095eb800fe80a9bc524579b974796eae51994
+# Using https://github.com/qbarbe/vw_web_builds/tree/v2026.7.0
+ARG VAULT_VERSION=d89052d3df9afad7c4944dd5f41730b4f24a2f8f
 ENV VAULT_VERSION=$VAULT_VERSION
 ENV VAULT_FOLDER=bw_clients
 ENV CHECKOUT_TAGS=false
